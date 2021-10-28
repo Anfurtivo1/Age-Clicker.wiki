@@ -1,1 +1,1 @@
-Welcome to the Age-Clicker wiki!
+Bienvenido a la wiki de Age Clicker
