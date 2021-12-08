@@ -1,3 +1,2 @@
 En este nivel vas a aprender sobre la historia y sus múltiples avances en la tecnología que incluso usamos hoy en día.
-
-![](file:///D:/Botones%20y%20demases/Nivel%201.png)
+![](https://gyazo.com/9e27e8f22b25e17fd1f21546cbc35fd5)
