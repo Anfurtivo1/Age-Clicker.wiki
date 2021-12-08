@@ -1,1 +1,1 @@
-En este videojuego vas a aprender los grandes descubrimientos de la humanidad junto a algunos datos y lugares interesantes de los mismos.
+### En este videojuego vas a aprender los grandes descubrimientos de la humanidad junto a algunos datos y lugares interesantes de los mismos.
