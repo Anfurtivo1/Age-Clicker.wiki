@@ -1,8 +1,13 @@
 En este nivel vas a aprender sobre la historia y sus múltiples avances en la tecnología que incluso usamos hoy en día.
 
 # Edificios de la época:
-* Carretilla
-* Cultivos
-* Caza
-* Artesanos
-* Abrigos de pieles
+* Carretilla (Coste 10)
+* Cultivos (Coste 20)
+* Caza (Coste 30)
+* Artesanos (Coste 40)
+* Abrigos de pieles (Coste 50)
+
+# Mejoras de la época:
+* Atapuerca
+* Castro de Baroña
+* Altamira
