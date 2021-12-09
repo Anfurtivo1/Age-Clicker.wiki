@@ -11,3 +11,5 @@ Esta época abarca desde la revolución Francesa hasta nuestros tiempos.
 * Nueva York
 * Londres
 * Tokio
+
+Para pasar al siguiente nivel necesitarás 7000 recursos.
