@@ -7,8 +7,8 @@ Esta época será el futuro que nos espera a la humanidad.
 * Teletransporte (Coste 240)
 * Clonación (Coste 250)
 # Mejoras de esta época:
-* La Luna
-* Júpiter
-* Saturno
+* La Luna (Coste 1300)
+* Júpiter (Coste 1400)
+* Saturno (Coste 1500)
 
 Este es el último nivel, simplemente te queda conseguir muchos mas recursos o renacer.
