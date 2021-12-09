@@ -11,3 +11,5 @@ En esta época de castillos y caballeros, hallaremos descubrimientos cuanto meno
 * Emerita Augusta
 * Castillo de Peñafiel
 * Real Alcazar
+
+Para pasar al siguiente nivel necesitarás 5000 recursos.
