@@ -10,3 +10,5 @@ En esta época, nos encontraremos algunos inventos muy interesantes.
 * 
 * 
 * 
+
+Para pasar al siguiente nivel necesitarás 3000 recursos.
