@@ -10,3 +10,5 @@ Esta época será el futuro que nos espera a la humanidad.
 * La Luna
 * Júpiter
 * Saturno
+
+Este es el último nivel, simplemente te queda conseguir muchos mas recursos o renacer.
