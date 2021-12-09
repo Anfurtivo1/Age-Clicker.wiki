@@ -11,3 +11,5 @@ En este nivel vas a aprender sobre la historia y sus múltiples avances en la te
 * Atapuerca
 * Castro de Baroña
 * Altamira
+
+Para pasar al siguiente nivel necesitarás 3000 recursos.
