@@ -1,0 +1,1 @@
+Andrés Sánchez Juárez: Programador, diseñador, artista del videojuego.
